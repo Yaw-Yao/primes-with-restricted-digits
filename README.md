@@ -7,17 +7,15 @@ School of Mathematical Sciences, University of Science and Technology of China
 
 ## Main result
 
-In 2016, Maynard proved that, for any prescribed decimal digit, there exist infinitely many primes whose decimal expansions omit that digit. A natural question is whether one can establish an asymptotic formula for the number of primes whose decimal expansions omit a given digit.
+In 2016, James Maynard proved that, for any prescribed decimal digit, there exist infinitely many primes whose decimal expansions omit that digit. A natural question is whether one can establish an asymptotic formula for the number of primes whose decimal expansions omit a given digit.
 
 Theorem 1.1 of the preprint gives the asymptotic formula
 
 ```math
 $$
-\boxed{
 \#\{p \in \mathcal{A}\}
 = \kappa_{\mathcal{A}} \frac{\#\mathcal{A}}{\log X}
-+ O\left(\frac{\#\mathcal{A}}{(\log X)^2}\right)
-}.
++ O\left(\frac{\#\mathcal{A}}{(\log X)^2}\right).
 $$
 ```
 
