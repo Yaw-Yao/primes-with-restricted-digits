@@ -19,7 +19,7 @@ $$
 $$
 ```
 
-The constant depends on which last digits remain available to primes greater than 5.
+The constant $\kappa_{\mathcal{A}}$ depends on which last digits remain available to primes greater than 5.
 
 <div align="center">
 
