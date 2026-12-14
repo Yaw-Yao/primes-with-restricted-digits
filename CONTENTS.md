@@ -3,7 +3,7 @@
 ## Number theory
 
 **[Primes with Restricted Digits: The Asymptotic Formula in Base Ten](preprints/Primes-with-Restricted-Digits-December-15-2026/paper.pdf)**  
-Xuanzhe Wang and Yao Wang · Version 1 · 15 December 2026
+Xuanzhe Wang and Yao Wang · Version 1 · 14 December 2026
 
 [Manuscript record](preprints/Primes-with-Restricted-Digits-December-15-2026/) · [BibTeX](preprints/Primes-with-Restricted-Digits-December-15-2026/citation.bib) · [History](history.md)
 
