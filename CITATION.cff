@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the preprint by Xuanzhe Wang and Yao Wang."
+title: "Primes with Restricted Digits: The Asymptotic Formula in Base Ten"
+authors:
+  - family-names: Wang
+    given-names: Xuanzhe
+  - family-names: Wang
+    given-names: Yao
+version: "1"
+date-released: 2026-12-15
+repository-code: "https://github.com/Yaw-Yao/primes-with-restricted-digits"
+url: "https://github.com/Yaw-Yao/primes-with-restricted-digits/tree/main/preprints/Primes-with-Restricted-Digits-December-15-2026"
+preferred-citation:
+  type: unpublished
+  title: "Primes with Restricted Digits: The Asymptotic Formula in Base Ten"
+  authors:
+    - family-names: Wang
+      given-names: Xuanzhe
+    - family-names: Wang
+      given-names: Yao
+  year: 2026
+  notes: "Preprint, version 1, 15 December 2026."
+  url: "https://github.com/Yaw-Yao/primes-with-restricted-digits/tree/main/preprints/Primes-with-Restricted-Digits-December-15-2026"
