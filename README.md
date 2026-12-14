@@ -12,9 +12,13 @@ In 2016, Maynard proved that, for any prescribed decimal digit, there exist infi
 Theorem 1.1 of the preprint gives the asymptotic formula
 
 ```math
-\#\{p\in\mathcal{A}(X) \mid p\text{ is prime}\}
-= \kappa_{\mathcal{A}}\frac{9^k}{\log X}
-+ O\left(\frac{9^k}{(\log X)^2}\right).
+$$
+\boxed{
+\#\{p \in \mathcal{A}\}
+= \kappa_{\mathcal{A}} \frac{\#\mathcal{A}}{\log X}
++ O\left(\frac{\#\mathcal{A}}{(\log X)^2}\right)
+}.
+$$
 ```
 
 The constant depends on which last digits remain available to primes greater than 5.
