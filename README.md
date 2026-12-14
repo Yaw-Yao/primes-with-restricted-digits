@@ -30,4 +30,4 @@ The constant depends on which last digits remain available to primes greater tha
 
 ## Manuscript status
 
-[Version 1](preprints/Primes-with-Restricted-Digits-December-15-2026/) is a 12-page preprint. WE state on page 1 that we used AI to complete the proof and that AI wrote this version under their guidance.
+[Version 1](preprints/Primes-with-Restricted-Digits-December-15-2026/) is a preprint. WE state on page 1 that we used AI to complete the proof and  AI wrote this version under our guidance.
