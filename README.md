@@ -7,7 +7,7 @@ School of Mathematical Sciences, University of Science and Technology of China
 
 ## Main result
 
-How many primes below a power of ten omit a given decimal digit? Fix a decimal digit $a_0$ and put $X=10^k$. Let $\mathcal{A}(X)$ consist of the integers in $[0,X)$ whose $k$ digits, **including leading zeros**, all differ from $a_0$. There are $9^k$ such integers.
+In 2016, Maynard proved that, for any prescribed decimal digit, there exist infinitely many primes whose decimal expansions omit that digit. A natural question is whether one can establish an asymptotic formula for the number of primes whose decimal expansions omit a given digit.
 
 Theorem 1.1 of the preprint gives the asymptotic formula
 
@@ -20,10 +20,9 @@ Theorem 1.1 of the preprint gives the asymptotic formula
 The constant depends on which last digits remain available to primes greater than 5.
 
 | Omitted digit | Admissible last digits coprime to 10 | $\kappa_{\mathcal{A}}$ |
-| --- | ---: | ---: |
+| :---: | :---: | :---: |
 | 1, 3, 7 or 9 | 3 | $5/6$ |
 | 0, 2, 4, 5, 6 or 8 | 4 | $10/9$ |
-
 ## The Type II estimate
 
 Proposition 2.2 treats the range $X^{8/25}\leq N\leq X^{1/2}$. Summing over frequencies associated with the lower digits before applying Cauchy's inequality introduces the congruence $n_1\equiv n_2\pmod B$. In Section 5 this forces a determinant to be divisible by $B$, sharpening the simultaneous rational approximation used in the lattice count. Section 6 combines the estimate with Vaughan's identity.
