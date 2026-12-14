@@ -7,15 +7,15 @@ School of Mathematical Sciences, University of Science and Technology of China
 
 ## Main result
 
-How many primes below a power of ten omit a given decimal digit? Fix a digit $a_0 \in \{0,1,\ldots,9\}$ and put $X=10^k$. Let $\mathcal{A}(X)$ consist of the integers in $[0,X)$ whose $k$ digits, **including leading zeros**, all differ from $a_0$. There are $9^k$ such integers.
+How many primes below a power of ten omit a given decimal digit? Fix a decimal digit $a_0$ and put $X=10^k$. Let $\mathcal{A}(X)$ consist of the integers in $[0,X)$ whose $k$ digits, **including leading zeros**, all differ from $a_0$. There are $9^k$ such integers.
 
 Theorem 1.1 of the preprint gives the asymptotic formula
 
-$$
+```math
 \#\{p\in\mathcal{A}(X) \mid p\text{ is prime}\}
 = \kappa_{\mathcal{A}}\frac{9^k}{\log X}
 + O\left(\frac{9^k}{(\log X)^2}\right).
-$$
+```
 
 The constant depends on which last digits remain available to primes greater than 5.
 
