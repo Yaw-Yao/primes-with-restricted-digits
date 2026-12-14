@@ -19,10 +19,14 @@ Theorem 1.1 of the preprint gives the asymptotic formula
 
 The constant depends on which last digits remain available to primes greater than 5.
 
+<div align="center">
+
 | Omitted digit | Admissible last digits coprime to 10 | $\kappa_{\mathcal{A}}$ |
 | :---: | :---: | :---: |
 | 1, 3, 7 or 9 | 3 | $5/6$ |
 | 0, 2, 4, 5, 6 or 8 | 4 | $10/9$ |
+
+</div>
 ## The Type II estimate
 
 Proposition 2.2 treats the range $X^{8/25}\leq N\leq X^{1/2}$. Summing over frequencies associated with the lower digits before applying Cauchy's inequality introduces the congruence $n_1\equiv n_2\pmod B$. In Section 5 this forces a determinant to be divisible by $B$, sharpening the simultaneous rational approximation used in the lattice count. Section 6 combines the estimate with Vaughan's identity.
