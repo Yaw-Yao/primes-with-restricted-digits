@@ -19,9 +19,17 @@ $$
 $$
 ```
 
-The constant $\kappa_{\mathcal{A}}$ depends on which last digits remain available to primes greater than 5.
+The constant $\kappa_{\mathcal{A}}$ depends on the greatest common divisor of $a_0$ and $10$.
 
 <div align="center">
+
+$$
+\kappa_{\mathcal{A}} =
+\begin{cases}
+\displaystyle \frac{5}{6}, & \text{if } (a_0,10)=1, \\[8pt]
+\displaystyle \frac{10}{9}, & \text{otherwise}.
+\end{cases}
+$$
 
 | Omitted digit | Admissible last digits coprime to 10 | $\kappa_{\mathcal{A}}$ |
 | :---: | :---: | :---: |
