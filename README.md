@@ -40,4 +40,4 @@ $$
 
 ## Manuscript status
 
-[Version 1](preprints/Primes-with-Restricted-Digits-December-15-2026/) is a preprint. WE state on page 1 that we used AI to complete the proof and  AI wrote this version under our guidance.
+[Version 1](preprints/Primes-with-Restricted-Digits-December-15-2026/) is a preprint. We state on page 1 that we used AI to complete the proof and  AI wrote this version under our guidance.
