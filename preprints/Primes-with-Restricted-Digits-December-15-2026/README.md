@@ -11,7 +11,7 @@ We prove the asymptotic formula predicted by Maynard for the number of primes wi
 
 ## Version 1
 
-Published on GitHub on 15 December 2026. The manuscript has 12 pages. The authors describe the role of AI in the proof and in the writing on page 1. See the [section guide](../../CONTENTS.md) for the main theorem and proof locations.
+Published on GitHub on 14 December 2026. The manuscript has 12 pages. The authors describe the role of AI in the proof and in the writing on page 1. See the [section guide](../../CONTENTS.md) for the main theorem and proof locations.
 
 ## Citation
 
